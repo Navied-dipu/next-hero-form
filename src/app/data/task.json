@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Complete project proposal",
+    "description": "Finalize and submit the Q2 project proposal to the management team",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-25",
+    "assignee": "John Doe",
+    "tags": ["work", "proposal"]
+  },
+  {
+    "id": 2,
+    "title": "Review code changes",
+    "description": "Review pull requests from the development team and provide feedback",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-22",
+    "assignee": "Sarah Smith",
+    "tags": ["code-review", "development"]
+  },
+  {
+    "id": 3,
+    "title": "Update documentation",
+    "description": "Update API documentation with new endpoints and parameters",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2026-04-15",
+    "assignee": "Mike Johnson",
+    "tags": ["documentation", "api"]
+  },
+  {
+    "id": 4,
+    "title": "Schedule team meeting",
+    "description": "Organize and schedule the weekly sync meeting for all team members",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": "2026-04-21",
+    "assignee": "Emma Wilson",
+    "tags": ["meeting", "coordination"]
+  },
+  {
+    "id": 5,
+    "title": "Deploy to production",
+    "description": "Deploy the latest version of the application to the production environment",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-20",
+    "assignee": "David Lee",
+    "tags": ["deployment", "production"]
+  }
+]
